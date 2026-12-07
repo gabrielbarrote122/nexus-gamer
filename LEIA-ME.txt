@@ -1,0 +1,27 @@
+NEXUS GAMER — LIMA14 | PROJETO INDIVIDUAL
+
+Como abrir:
+1. Extraia o ZIP.
+2. Abra a pasta no VS Code.
+3. Clique com o botão direito em index.html > Open with Live Server.
+   Também funciona abrindo index.html diretamente no navegador, sem PHP/XAMPP.
+
+Páginas: index.html, catalogo.html, sobre.html.
+Estilos: css/reset.css (reset de Eric Meyer) e css/estilos.css.
+Imagens: img/*.png (a maioria com fundo transparente).
+
+Atividades da LIMA14 aplicadas no código:
+- Elementos estruturais e seletores de ID e filho;
+- Float à direita e à esquerda, clearfix;
+- Header semântico, classes, position relative/absolute;
+- CSS reset, elementos block e inline;
+- Menu de departamentos, busca ilustrativa e banner de destaque;
+- Painéis e produtos alinhados com display:inline-block;
+- Seletores de atributo (input[type=search], a[href^=https]);
+- Rodapé semântico com imagens e links.
+
+Observações:
+- Projeto estático em HTML/CSS, sem PHP, banco, JavaScript ou carrinho funcional.
+- O campo de busca integra o exercício visual e leva ao catálogo, mas não filtra produtos.
+- Os preços são demonstrativos, conforme os arquivos do projeto anterior.
+- Os links de redes sociais levam aos sites gerais, como exemplo de layout.

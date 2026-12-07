@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Finalize seu pedido na NEXUS GAMER.">
+  <title>Finalizar compra | NEXUS GAMER</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/compra.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="canonical" href="https://gabrielbarrote122.github.io/nexus-gamer/compra.html">
+  <meta property="og:site_name" content="NEXUS GAMER">
+  <meta property="og:title" content="Finalizar compra | NEXUS GAMER">
+  <meta property="og:url" content="https://gabrielbarrote122.github.io/nexus-gamer/compra.html">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Explore teclados, mouses, headsets e acessórios para seu setup gamer na NEXUS GAMER.">
+</head>
+<body>
+<div class="topo-site">
+<header class="container cabecalho">
+  <h1 class="marca"><a href="index.html" aria-label="NEXUS GAMER — início"><span class="marca-icone">N</span> NEXUS <span class="marca-cor">GAMER</span></a></h1>
+  <nav class="menu-opcoes" aria-label="Menu principal"><ul><li><a href="index.html">Início</a></li><li><a href="catalogo.html">Catálogo</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="compra.html" aria-current="page">Comprar</a></li></ul></nav>
+  <span class="cabecalho-legenda">SEU UNIVERSO GAMER</span>
+</header>
+</div>
+<main>
+  <section class="pagina-titulo-wrap"><div class="container titulo-pagina"><span class="destaque-titulo">NEXUS / CHECKOUT</span><h2>Finalize seu pedido<span>.</span></h2><p>Preencha os dados abaixo para simular sua compra.</p></div></section>
+  <section class="container compra-layout">
+    <form class="formulario-compra row g-3" id="form-compra" novalidate>
+      <fieldset class="col-12"><legend>01. Produto escolhido</legend>
+        <label for="produto-escolhido">Selecione o produto</label>
+        <select id="produto-escolhido" name="produto" required>
+          <option value="" data-preco="0">Escolha um produto</option>
+          <option value="Teclado Nova TKL" data-preco="179.90">Teclado Nova TKL — R$ 179,90</option>
+          <option value="Teclado Pulse Full Size" data-preco="229.90">Teclado Pulse Full Size — R$ 229,90</option>
+          <option value="Teclado K68" data-preco="299.90">Teclado K68 — R$ 299,90</option>
+          <option value="Mouse Vortex Pro" data-preco="129.90">Mouse Vortex Pro — R$ 129,90</option>
+          <option value="Mouse Orion Wireless" data-preco="159.90">Mouse Orion Wireless — R$ 159,90</option>
+          <option value="Mouse Spark Essential" data-preco="89.90">Mouse Spark Essential — R$ 89,90</option>
+          <option value="Headset Aurora Wireless" data-preco="249.90">Headset Aurora Wireless — R$ 249,90</option>
+          <option value="Headset Eclipse 7.1" data-preco="219.90">Headset Eclipse 7.1 — R$ 219,90</option>
+          <option value="Headset Comet Stereo" data-preco="149.90">Headset Comet Stereo — R$ 149,90</option>
+          <option value="Controle Nebula Wireless" data-preco="199.90">Controle Nebula Wireless — R$ 199,90</option>
+          <option value="Mousepad Galaxy XL" data-preco="69.90">Mousepad Galaxy XL — R$ 69,90</option>
+          <option value="Suporte de Headset Orbit" data-preco="79.90">Suporte de Headset Orbit — R$ 79,90</option>
+        </select>
+        <label for="quantidade">Quantidade</label>
+        <input id="quantidade" name="quantidade" type="number" min="1" max="10" value="1" required>
+      </fieldset>
+      <fieldset class="col-12"><legend>02. Dados do cliente</legend>
+        <div class="campos-duplos"><div><label for="nome">Nome completo</label><input id="nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome" minlength="3" required></div><div><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required></div></div>
+        <div class="campos-duplos"><div><label for="telefone">Telefone</label><input id="telefone" name="telefone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" pattern="[0-9() +.-]{10,}" required></div><div><label for="cep">CEP</label><input id="cep" name="cep" type="text" inputmode="numeric" pattern="[0-9]{5}-?[0-9]{3}" autocomplete="postal-code" placeholder="00000-000" required></div></div>
+        <label for="endereco">Endereço de entrega</label><input id="endereco" name="endereco" type="text" autocomplete="street-address" placeholder="Rua, número e complemento" required>
+      </fieldset>
+      <fieldset class="col-12"><legend>03. Forma de pagamento</legend>
+        <div class="opcoes-pagamento"><label><input type="radio" name="pagamento" value="Pix" required> Pix</label><label><input type="radio" name="pagamento" value="Cartão"> Cartão</label><label><input type="radio" name="pagamento" value="Boleto"> Boleto</label></div>
+        <label for="avaliacao">Quanto você está animado para receber seu produto?</label>
+        <input id="avaliacao" name="avaliacao" type="range" min="0" max="10" value="8"><output id="valor-avaliacao" for="avaliacao">8/10</output>
+      </fieldset>
+      <button class="botao botao-enviar btn btn-primary" type="submit">Confirmar pedido <span aria-hidden="true">→</span></button>
+      <p class="aviso-formulario">Esta é uma simulação acadêmica. Nenhum pagamento será realizado e seus dados não serão enviados.</p>
+      <p class="mensagem-compra" id="mensagem-compra" role="status" aria-live="polite"></p>
+    </form>
+    <aside class="resumo-compra">
+      <span class="destaque-titulo">RESUMO DO PEDIDO</span><h2>Sua seleção</h2>
+      <table class="tabela-resumo"><tbody><tr><th>Produto</th><td id="resumo-produto">Não selecionado</td></tr><tr><th>Quantidade</th><td id="resumo-quantidade">1</td></tr><tr><th>Valor unitário</th><td id="resumo-unitario">R$ 0,00</td></tr><tr><th>Entrega</th><td>Grátis</td></tr><tr class="total"><th>Total</th><td id="resumo-total">R$ 0,00</td></tr></tbody></table>
+      <p class="resumo-nota"> <span>✦</span> Produtos selecionados direto do catálogo NEXUS GAMER.</p>
+      <a class="link-simples" href="catalogo.html">← Voltar ao catálogo</a>
+    </aside>
+  </section>
+</main>
+<footer class="rodape" id="rodape"><div class="container rodape-dentro clearfix"><div class="rodape-marca"><p class="rodape-logo">NEXUS <span>GAMER</span></p><p>Seu espaço para explorar o universo gamer.</p></div><nav class="rodape-links" aria-label="Links do rodapé"><a href="index.html">Início</a><a href="catalogo.html">Catálogo</a><a href="sobre.html">Sobre</a><a href="compra.html">Comprar</a></nav><ul class="social" aria-label="Redes sociais de exemplo"><li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" title="Instagram"><img src="img/icone-instagram.png" alt="Instagram"></a></li><li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" title="YouTube"><img src="img/icone-youtube.png" alt="YouTube"></a></li></ul></div><div class="container rodape-final"><p>Projeto individual de e-commerce — HTML + CSS</p><p>NEXUS GAMER • 2026</p></div></footer>
+</body>
+</html>

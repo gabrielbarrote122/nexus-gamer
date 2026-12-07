@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gabrielbarrote122.github.io/nexus-gamer/sitemap.xml

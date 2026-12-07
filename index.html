@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXUS GAMER — catálogo de produtos gamer em HTML e CSS.">
+  <title>Início | NEXUS GAMER</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="canonical" href="https://gabrielbarrote122.github.io/nexus-gamer/index.html">
+  <meta property="og:site_name" content="NEXUS GAMER">
+  <meta property="og:title" content="Início | NEXUS GAMER">
+  <meta property="og:url" content="https://gabrielbarrote122.github.io/nexus-gamer/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Explore teclados, mouses, headsets e acessórios para seu setup gamer na NEXUS GAMER.">
+</head>
+<body>
+<div class="topo-site">
+<header class="container cabecalho">
+  <h1 class="marca"><a href="index.html" aria-label="NEXUS GAMER — início"><span class="marca-icone">N</span> NEXUS <span class="marca-cor">GAMER</span></a></h1>
+  <nav class="menu-opcoes" aria-label="Menu principal"><ul><li><a href="index.html" aria-current="page">Início</a></li><li><a href="catalogo.html">Catálogo</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="compra.html">Comprar</a></li></ul></nav>
+  <span class="cabecalho-legenda">SEU UNIVERSO GAMER</span>
+</header>
+</div>
+<main>
+<!-- ELEMENTOS ESTRUTURAIS + FLUTUAÇÃO COM FLOAT -->
+<section class="hero">
+ <div class="container apresentacao clearfix" id="apresentacao">
+   <figure id="imagem-apresentacao">
+     <div class="circulo-orbita" aria-hidden="true"></div>
+     <img src="img/Controle Nebula Wireless.png" alt="Controle gamer roxo Nebula Wireless">
+     <figcaption>CONTROLE NEBULA WIRELESS</figcaption>
+   </figure>
+   <p class="destaque-titulo"><span class="linha-pequena"></span> TECNOLOGIA PARA SUA PRÓXIMA PARTIDA</p>
+   <h2>Seu jogo merece um <span>setup de respeito.</span></h2>
+   <p>Teclados, mouses, headsets e acessórios para transformar cada partida em uma nova experiência.</p>
+   <a class="botao" href="catalogo.html">Explorar catálogo <span aria-hidden="true">→</span></a>
+   <div class="hero-nota"><span>◈</span> Performance <b>•</b> Estilo <b>•</b> Tecnologia</div>
+ </div>
+</section>
+<!-- LINKS DE CATEGORIAS — inline-block -->
+<section class="container secao-categorias">
+  <div class="cabeca-secao"><div><span class="destaque-titulo">EXPLORE O CATÁLOGO</span><h2>Encontre seu upgrade</h2></div><a href="catalogo.html" class="link-simples">Ver tudo →</a></div>
+  <nav aria-label="Escolha uma categoria"><ul class="categorias-rapidas">
+   <li><a href="catalogo.html#teclados"><span class="icone-categoria">⌨</span><strong>Teclados</strong><small>RGB e mecânicos</small><span class="seta-categoria">↗</span></a></li>
+   <li><a href="catalogo.html#mouses"><span class="icone-categoria">◉</span><strong>Mouses</strong><small>Precisão e agilidade</small><span class="seta-categoria">↗</span></a></li>
+   <li><a href="catalogo.html#headsets"><span class="icone-categoria">♫</span><strong>Headsets</strong><small>Som para imersão</small><span class="seta-categoria">↗</span></a></li>
+   <li><a href="catalogo.html#acessorios"><span class="icone-categoria">✦</span><strong>Acessórios</strong><small>Complete seu setup</small><span class="seta-categoria">↗</span></a></li>
+  </ul></nav>
+</section>
+<!-- EXERCÍCIO DE MENU E DESTAQUE — menu flutuando à esquerda -->
+<section class="container vitrine-home clearfix">
+ <aside class="coluna-lateral" aria-label="Busca e departamentos">
+  <section class="busca"><h2>Buscar produto</h2>
+    <form action="catalogo.html" method="get" role="search">
+      <label class="oculto-visualmente" for="campo-busca">Buscar no catálogo</label>
+      <input id="campo-busca" type="search" name="busca" placeholder="Ex.: mouse gamer">
+      <button type="submit" title="Ir ao catálogo" aria-label="Ir ao catálogo">⌕</button>
+    </form>
+  </section>
+  <section class="menu-departamentos"><h2>Departamentos</h2><nav aria-label="Categorias"><ul>
+    <li><a href="catalogo.html#teclados"><span class="categoria-simbolo">⌨</span> Teclados <span class="seta">›</span></a></li>
+    <li><a href="catalogo.html#mouses"><span class="categoria-simbolo">◉</span> Mouses <span class="seta">›</span></a></li>
+    <li><a href="catalogo.html#headsets"><span class="categoria-simbolo">♫</span> Headsets <span class="seta">›</span></a></li>
+    <li><a href="catalogo.html#acessorios"><span class="categoria-simbolo">✦</span> Acessórios <span class="seta">›</span></a></li>
+  </ul></nav></section>
+  <div class="aside-chamada"><span>SEU SETUP,</span><br>SEU ESTILO<span class="ponto">.</span></div>
+</aside>
+ <div class="banner-destaque">
+   <div class="banner-texto"><span class="destaque-titulo">ESCOLHA CERTA</span><h2>Monte o setup do seu jeito.</h2>
+    <p>Descubra periféricos e acessórios que combinam com o seu estilo de jogo.</p>
+    <a class="link-banner" href="catalogo.html">Conhecer produtos <span>→</span></a></div>
+   <img src="img/teclado-k68.png" alt="Teclado gamer com iluminação colorida">
+ </div>
+</section>
+<!-- EXERCÍCIO DE INLINE-BLOCK — DOIS PAINÉIS DE PRODUTOS -->
+<section class="container sec-mostrador">
+ <div class="cabeca-secao"><div><span class="destaque-titulo">SELEÇÃO NEXUS</span><h2>Destaques do catálogo</h2></div><a href="catalogo.html" class="link-simples">Catálogo completo →</a></div>
+ <div class="paineis">
+  <section class="painel"><div class="titulo-painel"><h3>Para seu setup</h3><span>01 / 02</span></div><ol><li class="produto"><article class="produto-card">
+    <a class="produto-foto" href="catalogo.html#teclados" title="Ver a categoria teclados">
+      <img src="img/Teclado Nova TKL.png" alt="Teclado Nova TKL">
+      <span class="foto-brilho" aria-hidden="true"></span>
+    </a>
+    <div class="dados"><span class="etiqueta">Teclados</span><h4>Teclado Nova TKL</h4>
+    <p>Teclado compacto e prático.</p><strong>R$ 179,90</strong></div>
+  </article></li><li class="produto"><article class="produto-card">
+    <a class="produto-foto" href="catalogo.html#mouses" title="Ver a categoria mouses">
+      <img src="img/Mouse Orion Wireless.png" alt="Mouse Orion Wireless">
+      <span class="foto-brilho" aria-hidden="true"></span>
+    </a>
+    <div class="dados"><span class="etiqueta">Mouses</span><h4>Mouse Orion Wireless</h4>
+    <p>Mais liberdade sem fio.</p><strong>R$ 159,90</strong></div>
+  </article></li><li class="produto"><article class="produto-card">
+    <a class="produto-foto" href="catalogo.html#headsets" title="Ver a categoria headsets">
+      <img src="img/Headset Eclipse 7.1.png" alt="Headset Eclipse 7.1">
+      <span class="foto-brilho" aria-hidden="true"></span>
+    </a>
+    <div class="dados"><span class="etiqueta">Headsets</span><h4>Headset Eclipse 7.1</h4>
+    <p>Áudio imersivo para jogar.</p><strong>R$ 219,90</strong></div>
+  </article></li><li class="produto"><article class="produto-card">
+    <a class="produto-foto" href="catalogo.html#acessorios" title="Ver a categoria acessórios">
+      <img src="img/Mousepad Galaxy XL.png" alt="Mousepad Galaxy XL">
+      <span class="foto-brilho" aria-hidden="true"></span>
+    </a>
+    <div class="dados"><span class="etiqueta">Acessórios</span><h4>Mousepad Galaxy XL</h4>
+    <p>Mais espaço para seu mouse.</p><strong>R$ 69,90</strong></div>
+  </article></li></ol></section>
+  <section class="painel"><div class="titulo-painel"><h3>Favoritos da loja</h3><span>02 / 02</span></div><ol><li class="produto"><article class="produto-card">
+    <a class="produto-foto" href="catalogo.html#mouses" title="Ver a categoria mouses">
+      <img src="img/Mouse Vortex Pro.png" alt="Mouse Vortex Pro">
+      <span class="foto-brilho" aria-hidden="true"></span>
+    </a>
+    <div class="dados"><span class="etiqueta">Mouses</span><h4>Mouse Vortex Pro</h4>
+    <p>Precisão para cada movimento.</p><strong>R$ 129,90</strong></div>
+  </article></li><li class="produto"><article class="produto-card">
+    <a class="produto-foto" href="catalogo.html#teclados" title="Ver a categoria teclados">
+      <img src="img/Teclado Pulse Full Size.png" alt="Teclado Pulse Full Size">
+      <span class="foto-brilho" aria-hidden="true"></span>
+    </a>
+    <div class="dados"><span class="etiqueta">Teclados</span><h4>Teclado Pulse Full Size</h4>
+    <p>Iluminação RGB para o setup.</p><strong>R$ 229,90</strong></div>
+  </article></li><li class="produto"><article class="produto-card">
+    <a class="produto-foto" href="catalogo.html#acessorios" title="Ver a categoria acessórios">
+      <img src="img/Controle Nebula Wireless.png" alt="Controle Nebula Wireless">
+      <span class="foto-brilho" aria-hidden="true"></span>
+    </a>
+    <div class="dados"><span class="etiqueta">Acessórios</span><h4>Controle Nebula Wireless</h4>
+    <p>Controle wireless para jogar.</p><strong>R$ 199,90</strong></div>
+  </article></li><li class="produto"><article class="produto-card">
+    <a class="produto-foto" href="catalogo.html#headsets" title="Ver a categoria headsets">
+      <img src="img/Headset Comet Stereo.png" alt="Headset Comet Stereo">
+      <span class="foto-brilho" aria-hidden="true"></span>
+    </a>
+    <div class="dados"><span class="etiqueta">Headsets</span><h4>Headset Comet Stereo</h4>
+    <p>Som claro nas partidas.</p><strong>R$ 149,90</strong></div>
+  </article></li></ol></section>
+ </div>
+</section>
+</main>
+<footer class="rodape" id="rodape">
+  <div class="container rodape-dentro clearfix">
+   <div class="rodape-marca"><p class="rodape-logo">NEXUS <span>GAMER</span></p><p>Seu espaço para explorar o universo gamer.</p></div>
+   <nav class="rodape-links" aria-label="Links do rodapé"><a href="index.html">Início</a><a href="catalogo.html">Catálogo</a><a href="sobre.html">Sobre</a><a href="compra.html">Comprar</a></nav>
+   <ul class="social" aria-label="Redes sociais de exemplo"><li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" title="Instagram (link externo)"><img src="img/icone-instagram.png" alt="Instagram"></a></li><li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" title="YouTube (link externo)"><img src="img/icone-youtube.png" alt="YouTube"></a></li></ul>
+  </div>
+  <div class="container rodape-final"><p>Projeto individual de e-commerce — HTML + CSS</p><p>NEXUS GAMER • 2026</p></div>
+</footer>
+</body>
+</html>
